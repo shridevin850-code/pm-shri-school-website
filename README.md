@@ -1,0 +1,2 @@
+# pm-shri-school-website
+PM SHRI KARNATAK PUBLIC SCHOOL, KHANAGAVI B.K.
